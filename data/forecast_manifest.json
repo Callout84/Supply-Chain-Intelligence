@@ -1,0 +1,21 @@
+{
+  "model": "sazonal_12_meses",
+  "target_coverage": 0.9,
+  "scaled_radius": 0.4483037156704362,
+  "development": [
+    "2025-01",
+    "2025-06"
+  ],
+  "calibration": [
+    "2025-07",
+    "2025-12"
+  ],
+  "holdout": [
+    "2026-01",
+    "2026-11"
+  ],
+  "forecast": [
+    "2026-12",
+    "2027-11"
+  ]
+}

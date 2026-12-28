@@ -1,0 +1,13 @@
+{
+  "data": {
+    "data/monthly.csv": "0008c0f62caa18311cf187c56567a96b71c482005a20d9fb325caf9bb0ce24f5",
+    "data/uf_monthly.csv": "a4a71c48b9833b79a3b4766cc1f6f18ec9e08adb2a99de8135a19445f585d820",
+    "data/flows.csv": "3617a11a1c04247977217824484656384857f5062b7c4261b55c8b581bf6b9cd"
+  },
+  "models": {
+    "data/forecast.csv": "23e4da7cea2e63cd320b4ad8780ed03bb887fc685c5fcb07b4d77b628f3f7902",
+    "data/forecast_metrics.csv": "3e7c908f6e9dbca8a53842a97647011ee91dbaa43cd2551956baa876b31302c6",
+    "data/policies.csv": "f2910726d504c649b780652c30c0a361a246fd3b14fd00edee990dcb6a6bbf11",
+    "data/forecast_backtest.csv": "dd72fc9a1a0dafba7b7ab6a91d25346c57d0833f460aaadf957018b25be02dfa"
+  }
+}

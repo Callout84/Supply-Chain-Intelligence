@@ -1,0 +1,362 @@
+{
+  "html_sha256": "d96bb80e5d6bf7a44fdae2d1fb313389e3aa03c94454e0ea8d389daeebec9958",
+  "entrypoint": "file://index.html",
+  "checks": [
+    {
+      "check": "desktop-executive-render",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-exec-trend",
+          "chart-exec-cost",
+          "chart-exec-map",
+          "chart-exec-risk"
+        ],
+        "synthetic_label": true
+      }
+    },
+    {
+      "check": "desktop-quantitative-initial",
+      "status": "PASS",
+      "detail": {
+        "rows": 1320,
+        "months": 11,
+        "trace_sum_matches": [
+          {
+            "name": "Demanda",
+            "matches": [
+              "demand_units"
+            ]
+          },
+          {
+            "name": "Atendidas",
+            "matches": [
+              "fulfilled_units"
+            ]
+          }
+        ],
+        "cost_sum": 1669873.96,
+        "kpis": {
+          "orders": "40,9 mil",
+          "otif": "84,2%",
+          "rupture": "1,1%",
+          "cost": "R$ 1,7 mi",
+          "cost_per_order": "R$ 40,84"
+        }
+      }
+    },
+    {
+      "check": "accessible-controls",
+      "status": "PASS",
+      "detail": {
+        "labeled_selects_and_ranges": 12
+      }
+    },
+    {
+      "check": "plotly-legend-real-click",
+      "status": "PASS",
+      "detail": "Primeira série oculta e restaurada por clique real."
+    },
+    {
+      "check": "plotly-tooltip-actual-hover",
+      "status": "PASS",
+      "detail": "mar/2026Demanda : mar/2026Demanda: 19.161 un.Atendidas : mar/2026Atendidas: 18.898 un."
+    },
+    {
+      "check": "png-download-real",
+      "status": "PASS",
+      "detail": {
+        "filename": "sci-exec-trend.png",
+        "bytes": 62204
+      }
+    },
+    {
+      "check": "five-filter-selectors-and-chart-sql-reconciliation",
+      "status": "PASS",
+      "detail": {
+        "rows": 6,
+        "months": 6,
+        "trace_sum_matches": [
+          {
+            "name": "Demanda",
+            "matches": [
+              "demand_units",
+              "fulfilled_units"
+            ]
+          },
+          {
+            "name": "Atendidas",
+            "matches": [
+              "demand_units",
+              "fulfilled_units"
+            ]
+          }
+        ],
+        "cost_sum": 14388.98,
+        "kpis": {
+          "orders": "450",
+          "otif": "89,8%",
+          "rupture": "0,0%",
+          "cost": "R$ 14,4 mil",
+          "cost_per_order": "R$ 31,98"
+        }
+      }
+    },
+    {
+      "check": "csv-download-exact-filtered-sql-rows",
+      "status": "PASS",
+      "detail": {
+        "filename": "sci-recorte-2025-01_2025-06.csv",
+        "rows": 6,
+        "columns": 29,
+        "matching_cells": 174
+      }
+    },
+    {
+      "check": "map-synthetic-uf-filter-sql-reconciliation",
+      "status": "PASS",
+      "detail": {
+        "represented_ufs": 27,
+        "reconciled_filtered_ufs": 4
+      }
+    },
+    {
+      "check": "navigation-executive",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-exec-trend",
+          "chart-exec-cost",
+          "chart-exec-map",
+          "chart-exec-risk"
+        ]
+      }
+    },
+    {
+      "check": "navigation-inventory",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-abc",
+          "chart-inventory"
+        ]
+      }
+    },
+    {
+      "check": "navigation-demand",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-season",
+          "chart-forecast"
+        ]
+      }
+    },
+    {
+      "check": "navigation-suppliers",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-supplier",
+          "chart-flow",
+          "chart-cd"
+        ]
+      }
+    },
+    {
+      "check": "navigation-deliveries",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-delivery",
+          "chart-deliv-map",
+          "chart-delay"
+        ]
+      }
+    },
+    {
+      "check": "navigation-costs",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-costs",
+          "chart-cost-region",
+          "chart-cost-products"
+        ]
+      }
+    },
+    {
+      "check": "navigation-optimization",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-sim"
+        ]
+      }
+    },
+    {
+      "check": "navigation-governance",
+      "status": "PASS",
+      "detail": {
+        "charts": []
+      }
+    },
+    {
+      "check": "delivery-rate-sql-reconciliation",
+      "status": "PASS",
+      "detail": {
+        "rows": 6,
+        "matches": {
+          "otif": "Pontualidade",
+          "punctual": "Pontualidade"
+        }
+      }
+    },
+    {
+      "check": "inventory-coverage-sql-reconciliation",
+      "status": "PASS",
+      "detail": {
+        "sku": "P001",
+        "coverage_days": 23.014766201804758,
+        "risk_display": "Coberto"
+      }
+    },
+    {
+      "check": "forecast-projection-and-bounds-sql-reconciliation",
+      "status": "PASS",
+      "detail": {
+        "series": "P001/Sudeste",
+        "forecast_months": 12,
+        "all_three_quantities_match_sql": true
+      }
+    },
+    {
+      "check": "sankey-flow-sql-and-legend-toggle",
+      "status": "PASS",
+      "detail": {
+        "flow_units": {
+          "inbound": 2462,
+          "outbound": 2438
+        },
+        "inbound_toggle_verified": true
+      }
+    },
+    {
+      "check": "simulator-controls-and-download",
+      "status": "PASS",
+      "detail": {
+        "output_changed": true,
+        "download": "sci-cenario.json",
+        "bytes": 993,
+        "format_valid": true
+      }
+    },
+    {
+      "check": "reset-filters",
+      "status": "PASS",
+      "detail": {
+        "rows": 1320,
+        "months": 11,
+        "trace_sum_matches": [
+          {
+            "name": "Demanda",
+            "matches": [
+              "demand_units"
+            ]
+          },
+          {
+            "name": "Atendidas",
+            "matches": [
+              "fulfilled_units"
+            ]
+          }
+        ],
+        "cost_sum": 1669873.96,
+        "kpis": {
+          "orders": "40,9 mil",
+          "otif": "84,2%",
+          "rupture": "1,1%",
+          "cost": "R$ 1,7 mi",
+          "cost_per_order": "R$ 40,84"
+        }
+      }
+    },
+    {
+      "check": "desktop-sidebar",
+      "status": "PASS",
+      "detail": "Menu recolhível alternado e restaurado"
+    },
+    {
+      "check": "desktop-width-no-overflow",
+      "status": "PASS",
+      "detail": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "drawer": false,
+        "document_width": 1920,
+        "chart_width": 913.421875
+      }
+    },
+    {
+      "check": "responsive-768x1024",
+      "status": "PASS",
+      "detail": {
+        "viewport": [
+          768,
+          1024
+        ],
+        "drawer": false,
+        "document_width": 768,
+        "chart_width": 298
+      }
+    },
+    {
+      "check": "responsive-390x844",
+      "status": "PASS",
+      "detail": {
+        "viewport": [
+          390,
+          844
+        ],
+        "drawer": true,
+        "document_width": 390,
+        "chart_width": 344
+      }
+    },
+    {
+      "check": "mobile-tooltip-actual-touch",
+      "status": "PASS",
+      "detail": "mar/2026Demanda : mar/2026Demanda: 19.161 un.Atendidas : mar/2026Atendidas: 18.898 un."
+    },
+    {
+      "check": "no-page-javascript-errors",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "no-console-errors",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "no-remote-requests-offline",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "common-credential-pattern-scan",
+      "status": "PASS",
+      "detail": {
+        "source_files_scanned": 7,
+        "scope": "Padrões comuns de chaves; não constitui auditoria de segurança completa."
+      }
+    }
+  ],
+  "passed": 32,
+  "failed": 0,
+  "javascript_errors": [],
+  "console_errors": [],
+  "remote_requests_attempted": []
+}

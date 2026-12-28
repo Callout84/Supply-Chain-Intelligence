@@ -1,0 +1,29 @@
+name: Restaurar arquivos validados da publicação
+on:
+  push:
+    paths:
+      - '.publication-staging/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restaurar bytes originais e verificar SHA-256
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f .publication-staging/index.html.gz
+          test -f .publication-staging/supply_chain.sqlite.gz
+          gzip -dc .publication-staging/index.html.gz > index.html
+          gzip -dc .publication-staging/supply_chain.sqlite.gz > data/supply_chain.sqlite
+          printf '%s\n' '3dd679f0d3c1f6d865fb12fb872ae52c151d3b7676308e11ccb9921b3fa95a58  index.html' '8aeeabd2135c589631c71157b85caf5d3247e19ef50548fbaa42f64da230f8d4  data/supply_chain.sqlite' | sha256sum -c -
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm .publication-staging/index.html.gz .publication-staging/supply_chain.sqlite.gz
+          git add index.html data/supply_chain.sqlite
+          git commit -m 'Restore original validated HTML and SQLite files'
+          git push origin HEAD:main

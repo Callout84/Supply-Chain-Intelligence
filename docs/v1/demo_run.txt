@@ -1,0 +1,9 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "frames": 156,
+  "duration_ms": 13000,
+  "fps": 12,
+  "bytes": 695671,
+  "html_sha256": "d96bb80e5d6bf7a44fdae2d1fb313389e3aa03c94454e0ea8d389daeebec9958"
+}

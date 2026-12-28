@@ -1,0 +1,15 @@
+✔ 27 UF polygons and representative points inside supplied geometry (14.08781ms)
+✔ flow aggregate conserves total units, all, inbound and outbound in full dataset (226.274113ms)
+✔ filtered 2026 execution preserves 16 max visible, top-N by stage and volume (46.837396ms)
+✔ region, month and product filter preserve exact route units and distinct stages (1.75978ms)
+✔ UF cost and weighted OTIF are aggregated from source, not averaged rates (6.409128ms)
+✔ curve endpoints match UF points; intra-UF route loop closes, not fabricated GPS (0.500232ms)
+✔ unknown UFs and zero or invalid unit flows are ignored; tie order is deterministic (0.289679ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 800.218663

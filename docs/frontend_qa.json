@@ -1,0 +1,276 @@
+{
+  "html_sha256": "3dd679f0d3c1f6d865fb12fb872ae52c151d3b7676308e11ccb9921b3fa95a58",
+  "n_checks": 54,
+  "checks": [
+    {
+      "name": "Executive: 4 vertical KPIs",
+      "pass": true,
+      "detail": "['40.890', '84,2%', '1,1%', 'R$\\xa040,84']"
+    },
+    {
+      "name": "Executive: 3 charts plus quick simulator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Executive: no horizontal overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Executive: all critical insights in viewport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Full HD: all executive panels within viewport",
+      "pass": true,
+      "detail": "[677, 990, 1047]"
+    },
+    {
+      "name": "KPI column vertically stacked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Operational status 4 items",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "KPI comparison has preceding range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Open map contains route traces",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Map scope filters route direction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Map cost layer hides routes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Map OTIF layer visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Quick sim dynamic parameters",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Quick to full scenario exact inputs and outputs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Rail expands",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Rail collapses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Filter: region",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Filter: product",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV download",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "View inventory",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Charts inventory",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "View demand",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Charts demand",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "Forecast band single selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "View suppliers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Charts suppliers",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "name": "Flow legend toggles inbound",
+      "pass": true,
+      "detail": "(5, 4)"
+    },
+    {
+      "name": "View deliveries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Charts deliveries",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "name": "View costs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Charts costs",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "View optimization",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Charts optimization",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "Simulator interactive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Scenario export",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "View governance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Charts governance",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "Reset filter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Plotly legend toggle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PNG export",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Map PNG export",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Offline: no external HTTP requests",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Desktop: no JS console errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Mobile: no overflow",
+      "pass": true,
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "Mobile drawer visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile simulator no overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile simulator input",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile no JS errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "1280×720: no horizontal overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1280×720: inventory no horizontal overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1280×720: no JS errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "768×1024: no horizontal overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "768×1024: inventory no horizontal overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "768×1024: no JS errors",
+      "pass": true,
+      "detail": "[]"
+    }
+  ]
+}

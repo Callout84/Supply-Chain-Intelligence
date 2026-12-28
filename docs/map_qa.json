@@ -1,0 +1,128 @@
+{
+  "html_sha256": "3dd679f0d3c1f6d865fb12fb872ae52c151d3b7676308e11ccb9921b3fa95a58",
+  "checks": [
+    {
+      "check": "default routes: exact SQL, 27 UFs, 5 hubs",
+      "status": "PASS",
+      "detail": {
+        "visible_routes": 16,
+        "eligible_routes": 67,
+        "visible_units": 233720,
+        "eligible_units": 440505,
+        "uf_count": 27,
+        "hub_count": 5
+      }
+    },
+    {
+      "check": "desktop mouse route tooltip",
+      "status": "PASS",
+      "detail": "Saída · CD → UFCD Horizonte · SP → SPVolume no recorte: 40.812 un.18,6% do volume filtrado da etapaFaixa relativa: altoFluxo dentro da mesma UF.Conexão esquemática simulada."
+    },
+    {
+      "check": "real grouped legend clicks",
+      "status": "PASS",
+      "detail": "Grouped inbound route legend hidden and restored by real clicks."
+    },
+    {
+      "check": "actual PNG download",
+      "status": "PASS",
+      "detail": {
+        "filename": "sci-exec-map.png",
+        "bytes": 107830
+      }
+    },
+    {
+      "check": "stage inbound exact SQL",
+      "status": "PASS",
+      "detail": {
+        "visible_routes": 16,
+        "eligible_routes": 40,
+        "visible_units": 144199,
+        "eligible_units": 221354,
+        "uf_count": 27,
+        "hub_count": 5
+      }
+    },
+    {
+      "check": "stage outbound exact SQL",
+      "status": "PASS",
+      "detail": {
+        "visible_routes": 16,
+        "eligible_routes": 27,
+        "visible_units": 192497,
+        "eligible_units": 219151,
+        "uf_count": 27,
+        "hub_count": 5
+      }
+    },
+    {
+      "check": "cost and OTIF layer exact SQL",
+      "status": "PASS",
+      "detail": {
+        "cost": {
+          "states": 27,
+          "filtered_records_by_uf": 27
+        },
+        "otif": {
+          "states": 27,
+          "filtered_records_by_uf": 27
+        }
+      }
+    },
+    {
+      "check": "region/product/month filtered routes exact SQL",
+      "status": "PASS",
+      "detail": {
+        "visible_routes": 7,
+        "eligible_routes": 7,
+        "visible_units": 372,
+        "eligible_units": 372,
+        "uf_count": 27,
+        "hub_count": 5
+      }
+    },
+    {
+      "check": "filtered cost and OTIF layers exact SQL",
+      "status": "PASS",
+      "detail": {
+        "cost": {
+          "states": 27,
+          "filtered_records_by_uf": 7
+        },
+        "otif": {
+          "states": 27,
+          "filtered_records_by_uf": 7
+        }
+      }
+    },
+    {
+      "check": "mobile physical touch route tooltip",
+      "status": "PASS",
+      "detail": "Saída · CD → UFCD Horizonte · SP → SPVolume no recorte: 40.812 un.18,6% do volume filtrado da etapaFaixa relativa: altoFluxo dentro da mesma UF.Conexão esquemática simulada."
+    },
+    {
+      "check": "mobile physical touch CD Amazônia tooltip",
+      "status": "PASS",
+      "detail": "CD Amazônia · AMNorteEntradas selecionadas: 21.680 un.Saídas selecionadas: 21.418 un.Fluxo contabilizado no filtro.Centro fictício; ponto representativo da UF."
+    },
+    {
+      "check": "mobile physical touch Amazonas cost tooltip",
+      "status": "PASS",
+      "detail": "Amazonas (AM)NortePedidos destinados à UF: 1.095Unidades demandadas: 5.854Unidades atendidas: 5.810OTIF: 75,9%Custo logístico: R$ 52.705,01"
+    },
+    {
+      "check": "no JavaScript or console errors",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "offline: no remote requests",
+      "status": "PASS",
+      "detail": true
+    }
+  ],
+  "passed": 14,
+  "failed": 0,
+  "javascript_console_errors": [],
+  "remote_requests": []
+}

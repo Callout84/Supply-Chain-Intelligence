@@ -1,0 +1,710 @@
+{
+  "version": "2.0",
+  "html_sha256": "3dd679f0d3c1f6d865fb12fb872ae52c151d3b7676308e11ccb9921b3fa95a58",
+  "entrypoint": "file://index.html",
+  "checks": [
+    {
+      "check": "desktop-executive-render",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-exec-trend",
+          "chart-exec-map",
+          "chart-exec-risk"
+        ],
+        "synthetic_label": true
+      }
+    },
+    {
+      "check": "protected-v1-data-model-sql-hashes",
+      "status": "PASS",
+      "detail": {
+        "verified_files": 23,
+        "preserved_data_files": 14,
+        "changes": []
+      }
+    },
+    {
+      "check": "desktop-quantitative-initial",
+      "status": "PASS",
+      "detail": {
+        "rows": 1320,
+        "months": 11,
+        "trace_sum_matches": [
+          {
+            "name": "Demanda",
+            "matches": [
+              "demand_units"
+            ]
+          },
+          {
+            "name": "Atendidas",
+            "matches": [
+              "fulfilled_units"
+            ]
+          }
+        ],
+        "cost_sum": 1669873.96,
+        "kpis": {
+          "orders": "40.890",
+          "otif": "84,2%",
+          "rupture": "1,1%",
+          "cost_per_order": "R$ 40,84"
+        },
+        "total_cost": "Total: R$ 1,7 mi"
+      }
+    },
+    {
+      "check": "operational-status-strip-sql-initial",
+      "status": "PASS",
+      "detail": {
+        "stability": "Fora da meta",
+        "otif_pct": 84.17216923453167,
+        "rupture_pct": 1.0881829916682464,
+        "regional_alert_count": 5,
+        "trend_pct": 17.85019235121068,
+        "trend_months": [
+          "2026-10",
+          "2026-11"
+        ]
+      }
+    },
+    {
+      "check": "kpi-equal-duration-deltas-and-risk-deficit-initial",
+      "status": "PASS",
+      "detail": {
+        "kpi_comparison": [
+          "2025-02",
+          "2025-12"
+        ],
+        "deltas": {
+          "orders": "0.012479572128955578",
+          "otif": "0.0013066970499172603",
+          "rupture": "-0.0005062371897654148",
+          "cost-order": "-0.0022854467454451323"
+        },
+        "risk_rows": 5,
+        "risk_insight_reconciled": true
+      }
+    },
+    {
+      "check": "map-route-direction-top-eight-full-selection",
+      "status": "PASS",
+      "detail": {
+        "scope": "all",
+        "shown_routes": 16,
+        "shown_units": 233720,
+        "eligible_units": 440505,
+        "by_direction": {
+          "inbound": 8,
+          "outbound": 8
+        },
+        "hubs_sql_reconciled": 5
+      }
+    },
+    {
+      "check": "map-route-legend-real-click",
+      "status": "PASS",
+      "detail": {
+        "groups": [
+          "route-inbound",
+          "route-outbound"
+        ],
+        "group_legend_hidden_and_restored": "route-inbound"
+      }
+    },
+    {
+      "check": "map-actual-route-hover",
+      "status": "PASS",
+      "detail": "Saída · CD → UFCD Horizonte · SP → MGVolume no recorte: 19.856 un.9,1% do volume filtrado da etapaFaixa relativa: médioConexão esquemática simulada."
+    },
+    {
+      "check": "accessible-controls",
+      "status": "PASS",
+      "detail": {
+        "labeled_selects_and_ranges": 19
+      }
+    },
+    {
+      "check": "plotly-legend-real-click",
+      "status": "PASS",
+      "detail": "Primeira série oculta e restaurada por clique real."
+    },
+    {
+      "check": "plotly-tooltip-actual-hover",
+      "status": "PASS",
+      "detail": "mar/2026Demanda : mar/2026Demanda: 19.161 un.Atendidas : mar/2026Atendidas: 18.898 un."
+    },
+    {
+      "check": "png-download-real",
+      "status": "PASS",
+      "detail": {
+        "filename": "sci-exec-trend.png",
+        "bytes": 63128
+      }
+    },
+    {
+      "check": "quick-simulator-independent-selectors",
+      "status": "PASS",
+      "detail": {
+        "quick_sku": "P001",
+        "quick_region": "Sudeste",
+        "global_filters_unchanged": true
+      }
+    },
+    {
+      "check": "genuine-month-granularity-and-range-normalization",
+      "status": "PASS",
+      "detail": {
+        "available_months": 47,
+        "earliest": "2023-01",
+        "latest": "2026-11",
+        "single_month": "2025-03",
+        "exact_sql_rows": 120,
+        "first_month_no_invented_comparison": true
+      }
+    },
+    {
+      "check": "five-filter-selectors-and-chart-sql-reconciliation",
+      "status": "PASS",
+      "detail": {
+        "rows": 6,
+        "months": 6,
+        "trace_sum_matches": [
+          {
+            "name": "Demanda",
+            "matches": [
+              "demand_units",
+              "fulfilled_units"
+            ]
+          },
+          {
+            "name": "Atendidas",
+            "matches": [
+              "demand_units",
+              "fulfilled_units"
+            ]
+          }
+        ],
+        "cost_sum": 14388.98,
+        "kpis": {
+          "orders": "450",
+          "otif": "89,8%",
+          "rupture": "0,0%",
+          "cost_per_order": "R$ 31,98"
+        },
+        "total_cost": "Total: R$ 14,4 mil"
+      }
+    },
+    {
+      "check": "operational-status-filtered-and-previous-month",
+      "status": "PASS",
+      "detail": {
+        "stability": "Fora da meta",
+        "otif_pct": 89.77777777777777,
+        "rupture_pct": 0.0,
+        "regional_alert_count": 1,
+        "trend_pct": -11.538461538461542,
+        "trend_months": [
+          "2025-05",
+          "2025-06"
+        ]
+      }
+    },
+    {
+      "check": "kpi-equal-duration-deltas-and-risk-deficit-filtered",
+      "status": "PASS",
+      "detail": {
+        "kpi_comparison": [
+          "2024-07",
+          "2024-12"
+        ],
+        "deltas": {
+          "orders": "-0.15413533834586465",
+          "otif": "0.031236424394319173",
+          "rupture": "0",
+          "cost-order": "-0.00011979590259987658"
+        },
+        "risk_rows": 1,
+        "risk_insight_reconciled": true
+      }
+    },
+    {
+      "check": "csv-download-exact-filtered-sql-rows",
+      "status": "PASS",
+      "detail": {
+        "filename": "sci-recorte-2025-01_2025-06.csv",
+        "rows": 6,
+        "columns": 29,
+        "matching_cells": 174
+      }
+    },
+    {
+      "check": "map-synthetic-uf-filter-sql-reconciliation",
+      "status": "PASS",
+      "detail": {
+        "represented_ufs": 27,
+        "reconciled_filtered_ufs": 4,
+        "map_modes": [
+          "cost",
+          "otif"
+        ]
+      }
+    },
+    {
+      "check": "map-filtered-route-directions-and-volumes",
+      "status": "PASS",
+      "detail": [
+        {
+          "scope": "inbound",
+          "shown_routes": 1,
+          "shown_units": 2462,
+          "eligible_units": 2462,
+          "by_direction": {
+            "inbound": 1,
+            "outbound": 0
+          },
+          "hubs_sql_reconciled": 5
+        },
+        {
+          "scope": "outbound",
+          "shown_routes": 4,
+          "shown_units": 2438,
+          "eligible_units": 2438,
+          "by_direction": {
+            "inbound": 0,
+            "outbound": 4
+          },
+          "hubs_sql_reconciled": 5
+        },
+        {
+          "scope": "all",
+          "shown_routes": 5,
+          "shown_units": 4900,
+          "eligible_units": 4900,
+          "by_direction": {
+            "inbound": 1,
+            "outbound": 4
+          },
+          "hubs_sql_reconciled": 5
+        }
+      ]
+    },
+    {
+      "check": "navigation-executive",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-exec-trend",
+          "chart-exec-map",
+          "chart-exec-risk"
+        ]
+      }
+    },
+    {
+      "check": "navigation-inventory",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-abc",
+          "chart-inventory"
+        ]
+      }
+    },
+    {
+      "check": "navigation-demand",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-season",
+          "chart-forecast"
+        ]
+      }
+    },
+    {
+      "check": "navigation-suppliers",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-supplier",
+          "chart-flow",
+          "chart-cd"
+        ]
+      }
+    },
+    {
+      "check": "navigation-deliveries",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-delivery",
+          "chart-deliv-map",
+          "chart-delay"
+        ]
+      }
+    },
+    {
+      "check": "navigation-costs",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-costs",
+          "chart-exec-cost",
+          "chart-cost-region",
+          "chart-cost-products"
+        ]
+      }
+    },
+    {
+      "check": "navigation-optimization",
+      "status": "PASS",
+      "detail": {
+        "charts": [
+          "chart-sim"
+        ]
+      }
+    },
+    {
+      "check": "navigation-governance",
+      "status": "PASS",
+      "detail": {
+        "charts": []
+      }
+    },
+    {
+      "check": "cost-donut-relocated-to-costs-and-sql-reconciled",
+      "status": "PASS",
+      "detail": {
+        "cost_sum": 14388.98,
+        "three_components_verified": true
+      }
+    },
+    {
+      "check": "delivery-rate-sql-reconciliation",
+      "status": "PASS",
+      "detail": {
+        "rows": 6,
+        "matches": {
+          "otif": "Pontualidade",
+          "punctual": "Pontualidade"
+        }
+      }
+    },
+    {
+      "check": "inventory-coverage-sql-reconciliation",
+      "status": "PASS",
+      "detail": {
+        "sku": "P001",
+        "coverage_days": 23.014766201804758,
+        "risk_display": "Coberto"
+      }
+    },
+    {
+      "check": "forecast-projection-and-bounds-sql-reconciliation",
+      "status": "PASS",
+      "detail": {
+        "series": "P001/Sudeste",
+        "forecast_months": 12,
+        "all_three_quantities_match_sql": true
+      }
+    },
+    {
+      "check": "sankey-flow-sql-and-legend-toggle",
+      "status": "PASS",
+      "detail": {
+        "flow_units": {
+          "inbound": 2462,
+          "outbound": 2438
+        },
+        "inbound_toggle_verified": true
+      }
+    },
+    {
+      "check": "quick-simulator-transfer-to-advanced-and-python",
+      "status": "PASS",
+      "detail": {
+        "sku": "P001",
+        "region": "Sudeste",
+        "quick_input_transfer": true,
+        "advanced_download": "sci-cenario.json",
+        "python_model_fields": 13,
+        "quick_outputs_text": "Estoque-alvo\n357 un.\nPedido sugerido\n31 un.\nServiço modelado\n97,2%\nEconomia/mês\nR$ 336,76"
+      }
+    },
+    {
+      "check": "simulator-controls-and-download",
+      "status": "PASS",
+      "detail": {
+        "output_changed": true,
+        "download": "sci-cenario.json",
+        "bytes": 993,
+        "format_valid": true
+      }
+    },
+    {
+      "check": "reset-filters",
+      "status": "PASS",
+      "detail": {
+        "rows": 1320,
+        "months": 11,
+        "trace_sum_matches": [
+          {
+            "name": "Demanda",
+            "matches": [
+              "demand_units"
+            ]
+          },
+          {
+            "name": "Atendidas",
+            "matches": [
+              "fulfilled_units"
+            ]
+          }
+        ],
+        "cost_sum": 1669873.96,
+        "kpis": {
+          "orders": "40.890",
+          "otif": "84,2%",
+          "rupture": "1,1%",
+          "cost_per_order": "R$ 40,84"
+        },
+        "total_cost": "Total: R$ 1,7 mi"
+      }
+    },
+    {
+      "check": "desktop-sidebar",
+      "status": "PASS",
+      "detail": {
+        "initial_expanded": false,
+        "width_initial": 70,
+        "width_toggled": 240,
+        "restored": true
+      }
+    },
+    {
+      "check": "fullhd-map-dominance-four-vertical-kpis-and-module-bounds",
+      "status": "PASS",
+      "detail": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "boxes": {
+          "#operational-status": {
+            "x": 576.328125,
+            "y": 122.21875,
+            "w": 1306.671875,
+            "h": 60.78125,
+            "right": 1883,
+            "bottom": 183
+          },
+          "#chart-exec-map": {
+            "x": 106,
+            "y": 280.328125,
+            "w": 1159.171875,
+            "h": 388.546875,
+            "right": 1265.171875,
+            "bottom": 668.875
+          },
+          "#kpi-grid": {
+            "x": 1289.171875,
+            "y": 228.875,
+            "w": 608.8125,
+            "h": 448,
+            "right": 1897.984375,
+            "bottom": 676.875
+          },
+          ".command-top-grid": {
+            "x": 92,
+            "y": 211.734375,
+            "w": 1806,
+            "h": 465.140625,
+            "right": 1898,
+            "bottom": 676.875
+          },
+          ".command-bottom-grid": {
+            "x": 92,
+            "y": 688.875,
+            "w": 1806,
+            "h": 301.234375,
+            "right": 1898,
+            "bottom": 990.109375
+          },
+          "#chart-exec-trend": {
+            "x": 104,
+            "y": 754.125,
+            "w": 628.5625,
+            "h": 220,
+            "right": 732.5625,
+            "bottom": 974.125
+          },
+          "#chart-exec-risk": {
+            "x": 766.5625,
+            "y": 754.125,
+            "w": 519.828125,
+            "h": 220,
+            "right": 1286.390625,
+            "bottom": 974.125
+          },
+          ".quick-panel": {
+            "x": 1308.390625,
+            "y": 688.875,
+            "w": 589.59375,
+            "h": 301.234375,
+            "right": 1897.984375,
+            "bottom": 990.109375
+          },
+          "#quick-results": {
+            "x": 1320.390625,
+            "y": 915.125,
+            "w": 565.59375,
+            "h": 47.84375,
+            "right": 1885.984375,
+            "bottom": 962.96875
+          }
+        },
+        "vertical_kpi_cards": [
+          {
+            "x": 1289.171875,
+            "y": 228.875,
+            "w": 608.8125,
+            "h": 106,
+            "bottom": 334.875
+          },
+          {
+            "x": 1289.171875,
+            "y": 342.875,
+            "w": 608.8125,
+            "h": 106,
+            "bottom": 448.875
+          },
+          {
+            "x": 1289.171875,
+            "y": 456.875,
+            "w": 608.8125,
+            "h": 106,
+            "bottom": 562.875
+          },
+          {
+            "x": 1289.171875,
+            "y": 570.875,
+            "w": 608.8125,
+            "h": 106,
+            "bottom": 676.875
+          }
+        ],
+        "fully_above_fold": [
+          "#operational-status",
+          "#chart-exec-map",
+          "#kpi-grid",
+          ".command-top-grid",
+          ".command-bottom-grid",
+          "#chart-exec-trend",
+          "#chart-exec-risk",
+          ".quick-panel",
+          "#quick-results"
+        ]
+      }
+    },
+    {
+      "check": "desktop-width-no-overflow",
+      "status": "PASS",
+      "detail": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "drawer": false,
+        "document_width": 1920,
+        "chart_width": 628.5625,
+        "table_scroll": {
+          "client": 1776,
+          "scroll": 1776,
+          "overflowX": "auto",
+          "right": 1883
+        }
+      }
+    },
+    {
+      "check": "responsive-768x1024",
+      "status": "PASS",
+      "detail": {
+        "viewport": [
+          768,
+          1024
+        ],
+        "drawer": false,
+        "document_width": 768,
+        "chart_width": 308,
+        "table_scroll": {
+          "client": 644,
+          "scroll": 678,
+          "overflowX": "auto",
+          "right": 739
+        }
+      }
+    },
+    {
+      "check": "responsive-390x844",
+      "status": "PASS",
+      "detail": {
+        "viewport": [
+          390,
+          844
+        ],
+        "drawer": true,
+        "document_width": 390,
+        "chart_width": 350,
+        "table_scroll": {
+          "client": 346,
+          "scroll": 678,
+          "overflowX": "auto",
+          "right": 368
+        }
+      }
+    },
+    {
+      "check": "mobile-tooltip-actual-touch",
+      "status": "PASS",
+      "detail": "mar/2026Demanda : mar/2026Demanda: 19.161 un.Atendidas : mar/2026Atendidas: 18.898 un."
+    },
+    {
+      "check": "mobile-map-actual-hub-and-route-touch",
+      "status": "PASS",
+      "detail": {
+        "physical_tap_tooltips": {
+          "hubs": "CD Amazônia · AMNorteEntradas selecionadas: 21.680 un.Saídas selecionadas: 21.418 un.Fluxo contabilizado no filtro.Centro fictício; ponto representativo da UF.",
+          "route": "Entrada · fornecedor → CDOrigem Ipê · MG → CD Horizonte · SPVolume no recorte: 8.328 un.3,8% do volume filtrado da etapaFaixa relativa: médioConexão esquemática simulada."
+        }
+      }
+    },
+    {
+      "check": "no-page-javascript-errors",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "no-console-errors",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "no-remote-requests-offline",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "common-credential-pattern-scan",
+      "status": "PASS",
+      "detail": {
+        "source_files_scanned": 8,
+        "scope": "Padrões comuns de chaves; não constitui auditoria de segurança completa."
+      }
+    }
+  ],
+  "passed": 47,
+  "failed": 0,
+  "javascript_errors": [],
+  "console_errors": [],
+  "remote_requests_attempted": []
+}

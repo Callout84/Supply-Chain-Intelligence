@@ -1,0 +1,19 @@
+rule,observed,expected,status,details
+chave_mensal,0,0,PASS,Grão mensal único
+chaves_estrangeiras,0,0,PASS,Zero referências órfãs
+conciliacao_fluxos,0,0,PASS,Fluxos de entrada=recebimentos e de saída=expedições
+conciliacao_uf,0,0,PASS,Todos os oito totais UF agregam ao CD/region por produto e mês
+continuidade_estoque,0,0,PASS,Fechamento anterior=abertura atual
+custos_mensais,0,0,PASS,Custos fecham ao centavo
+datas_fornecedores,0,0,PASS,Recebimentos no início do mês
+datas_pedidos,0,0,PASS,Coortes fechadas no mês
+grade_mensal,5640,5640,PASS,47 meses × 24 produtos × 5 regiões
+grade_uf,30456,30456,PASS,Inclui UFs sem pedidos no recorte
+integridade_sqlite,1,1,PASS,PRAGMA integrity_check
+nulos_mensais,0,0,PASS,Nenhum nulo em campos críticos; datas/status nulos somente quando sem entrega
+pedidos_otif,0,0,PASS,Hierarquia de pedidos e ruptura
+periodo,0,0,PASS,Fatos operacionais de janeiro/2023 a novembro/2026
+saldo_estoque,0,0,PASS,Inicial+recebimentos−expedições=final
+soma_pedidos,168771,168771,PASS,Sem fanout nas junções
+uf_regiao_cd,0,0,PASS,Pedidos atendidos pelo CD da mesma macrorregião
+ufs,27,27,PASS,Todas as 27 UFs

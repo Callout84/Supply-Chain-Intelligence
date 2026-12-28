@@ -1,0 +1,173 @@
+{
+  "kind": "synthetic",
+  "seed": 42,
+  "period_start": "2023-01",
+  "period_end": "2026-11",
+  "as_of": "2026-11-30",
+  "currency": "BRL nominal",
+  "stage": "ETL checkpoint before optional analytical snapshots",
+  "tables": {
+    "dim_calendar": 1461,
+    "dim_carrier": 4,
+    "dim_cd": 5,
+    "dim_month": 48,
+    "dim_product": 24,
+    "dim_region": 5,
+    "dim_supplier": 8,
+    "dim_uf": 27,
+    "fact_inventory": 5640,
+    "fact_order": 168771,
+    "fact_purchase": 7960,
+    "quality_audit": 18
+  },
+  "views": {
+    "v_monthly": 5640,
+    "v_uf_monthly": 30456,
+    "v_flows": 32240
+  },
+  "summary": {
+    "demand_units": 911475,
+    "fulfilled_units": 900502,
+    "orders": 168771,
+    "delivered_orders": 166874,
+    "on_time_orders": 141994,
+    "otif_orders": 141728,
+    "total_logistics_cost_brl": 6886444.27,
+    "sales_brl": 72949637.9
+  },
+  "validation": [
+    {
+      "rule": "integridade_sqlite",
+      "observed": 1,
+      "expected": 1,
+      "status": "PASS",
+      "details": "PRAGMA integrity_check"
+    },
+    {
+      "rule": "chaves_estrangeiras",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS",
+      "details": "Zero referências órfãs"
+    },
+    {
+      "rule": "grade_mensal",
+      "observed": 5640,
+      "expected": 5640,
+      "status": "PASS",
+      "details": "47 meses × 24 produtos × 5 regiões"
+    },
+    {
+      "rule": "grade_uf",
+      "observed": 30456,
+      "expected": 30456,
+      "status": "PASS",
+      "details": "Inclui UFs sem pedidos no recorte"
+    },
+    {
+      "rule": "ufs",
+      "observed": 27,
+      "expected": 27,
+      "status": "PASS",
+      "details": "Todas as 27 UFs"
+    },
+    {
+      "rule": "periodo",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS",
+      "details": "Fatos operacionais de janeiro/2023 a novembro/2026"
+    },
+    {
+      "rule": "saldo_estoque",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS",
+      "details": "Inicial+recebimentos−expedições=final"
+    },
+    {
+      "rule": "continuidade_estoque",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS",
+      "details": "Fechamento anterior=abertura atual"
+    },
+    {
+      "rule": "uf_regiao_cd",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS",
+      "details": "Pedidos atendidos pelo CD da mesma macrorregião"
+    },
+    {
+      "rule": "datas_pedidos",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS",
+      "details": "Coortes fechadas no mês"
+    },
+    {
+      "rule": "datas_fornecedores",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS",
+      "details": "Recebimentos no início do mês"
+    },
+    {
+      "rule": "pedidos_otif",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS",
+      "details": "Hierarquia de pedidos e ruptura"
+    },
+    {
+      "rule": "custos_mensais",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS",
+      "details": "Custos fecham ao centavo"
+    },
+    {
+      "rule": "conciliacao_uf",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS",
+      "details": "Todos os oito totais UF agregam ao CD/region por produto e mês"
+    },
+    {
+      "rule": "conciliacao_fluxos",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS",
+      "details": "Fluxos de entrada=recebimentos e de saída=expedições"
+    },
+    {
+      "rule": "soma_pedidos",
+      "observed": 168771,
+      "expected": 168771,
+      "status": "PASS",
+      "details": "Sem fanout nas junções"
+    },
+    {
+      "rule": "chave_mensal",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS",
+      "details": "Grão mensal único"
+    },
+    {
+      "rule": "nulos_mensais",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS",
+      "details": "Nenhum nulo em campos críticos; datas/status nulos somente quando sem entrega"
+    }
+  ],
+  "sha256": {
+    "flows.csv": "3617a11a1c04247977217824484656384857f5062b7c4261b55c8b581bf6b9cd",
+    "monthly.csv": "0008c0f62caa18311cf187c56567a96b71c482005a20d9fb325caf9bb0ce24f5",
+    "quality_audit.csv": "bea72cd139c0d1e72e596c26b74445ea45e36446b720c5daa33efda6da90bd71",
+    "supply_chain.sqlite": "5bbae3e344bde37feb3b3bdd8fcacc1a4b1e367d68cc2a5fee5a2282c8bed466",
+    "uf_monthly.csv": "a4a71c48b9833b79a3b4766cc1f6f18ec9e08adb2a99de8135a19445f585d820"
+  }
+}

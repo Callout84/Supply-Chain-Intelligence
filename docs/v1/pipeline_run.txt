@@ -1,0 +1,42 @@
+> src/data_pipeline.py
+{"seed": 42, "counts": {"dim_calendar": 1461, "dim_carrier": 4, "dim_cd": 5, "dim_month": 48, "dim_product": 24, "dim_region": 5, "dim_supplier": 8, "dim_uf": 27, "fact_inventory": 5640, "fact_order": 168771, "fact_purchase": 7960, "quality_audit": 18}, "views": {"v_monthly": 5640, "v_uf_monthly": 30456, "v_flows": 32240}, "quality_passes": 18}
+> src/analytics.py
+{"model": "sazonal_12_meses", "target_coverage": 0.9, "scaled_radius": 0.4483037156704362, "development": ["2025-01", "2025-06"], "calibration": ["2025-07", "2025-12"], "holdout": ["2026-01", "2026-11"], "forecast": ["2026-12", "2027-11"]}
+           model       mae      wape  coverage       split    n
+    naive_ultimo 63.994444 41.997995       NaN development  720
+   media_3_meses 48.749074 31.992830       NaN development  720
+sazonal_12_meses 31.197222 20.473977       NaN development  720
+   ridge_sazonal 49.860095 32.721966       NaN development  720
+sazonal_12_meses 32.248611 18.059282 90.138889 calibration  720
+    naive_ultimo 52.297727 31.157419       NaN     holdout 1320
+   media_3_meses 43.468434 25.897191       NaN     holdout 1320
+sazonal_12_meses 33.030303 19.678465 92.272727     holdout 1320
+   ridge_sazonal 27.171232 16.187806       NaN     holdout 1320
+> src/build_dashboard.py
+{
+  "dataset": "synthetic",
+  "cutoff": "2026-11",
+  "rows": {
+    "monthly": 5640,
+    "uf_monthly": 30456,
+    "flows": 32240,
+    "forecast": 1440,
+    "forecast_metrics": 9,
+    "policies": 120,
+    "forecast_backtest": 8880
+  },
+  "hashes": {
+    "data/supply_chain.sqlite": "dc2e67bf881565eeebef8219dd5a98c147b5859b1f8aa48b889f07c671a7420d",
+    "index.html": "5d03e761402287c3045e0ee41238805cb0a287ae72963e699142ad65c48fc2b2",
+    "assets/brazil_uf.geojson": "c17d4b05b21718c8af89521bac19ca7ccdf6de23a99d6dbb5ae0d01af23bfb13",
+    "vendor/plotly.min.js": "3baddf12a4f47ac22f006078f95c38b21abd53d1511b80e600a60cf0c52bab6e",
+    "data/monthly.csv": "0008c0f62caa18311cf187c56567a96b71c482005a20d9fb325caf9bb0ce24f5",
+    "data/uf_monthly.csv": "a4a71c48b9833b79a3b4766cc1f6f18ec9e08adb2a99de8135a19445f585d820",
+    "data/flows.csv": "3617a11a1c04247977217824484656384857f5062b7c4261b55c8b581bf6b9cd",
+    "data/forecast.csv": "23e4da7cea2e63cd320b4ad8780ed03bb887fc685c5fcb07b4d77b628f3f7902",
+    "data/forecast_metrics.csv": "3e7c908f6e9dbca8a53842a97647011ee91dbaa43cd2551956baa876b31302c6",
+    "data/policies.csv": "f2910726d504c649b780652c30c0a361a246fd3b14fd00edee990dcb6a6bbf11",
+    "data/forecast_backtest.csv": "dd72fc9a1a0dafba7b7ab6a91d25346c57d0833f460aaadf957018b25be02dfa"
+  },
+  "publication": "not published"
+}

@@ -1,0 +1,15 @@
+{
+  "version": "2.0",
+  "no_etl_or_model_fit": true,
+  "verified_immutable_files": 26,
+  "rows": {
+    "monthly": 5640,
+    "uf_monthly": 30456,
+    "flows": 32240,
+    "forecast": 1440,
+    "forecast_metrics": 9,
+    "policies": 120
+  },
+  "hubs": 5,
+  "html_sha256": "3dd679f0d3c1f6d865fb12fb872ae52c151d3b7676308e11ccb9921b3fa95a58"
+}
