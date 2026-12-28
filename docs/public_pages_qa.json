@@ -1,0 +1,79 @@
+{
+  "url": "https://callout84.github.io/Supply-Chain-Intelligence/",
+  "public_session": true,
+  "transport": "HTTPS with system trust and exact file hashes; Chromium using environment proxy when configured",
+  "html_sha256": "3dd679f0d3c1f6d865fb12fb872ae52c151d3b7676308e11ccb9921b3fa95a58",
+  "passed": 9,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Public HTML HTTP 200 and SHA-256 equal to validated file",
+      "pass": true,
+      "detail": {
+        "bytes": 19486152,
+        "sha256": "3dd679f0d3c1f6d865fb12fb872ae52c151d3b7676308e11ccb9921b3fa95a58"
+      }
+    },
+    {
+      "name": "assets/cover.png public byte-identical and decodable",
+      "pass": true,
+      "detail": {
+        "size": [
+          1600,
+          900
+        ],
+        "frames": 1,
+        "sha256": "8c18867f76ee6807603ec20de394071da9ea65f1be328f7048e89709581dbc68"
+      }
+    },
+    {
+      "name": "assets/demo.gif public byte-identical and decodable",
+      "pass": true,
+      "detail": {
+        "size": [
+          1920,
+          1080
+        ],
+        "frames": 156,
+        "sha256": "8a1c4920ba720252892637803403352c0fee82b6208b84001b5453cc3fc18b22"
+      }
+    },
+    {
+      "name": "Unauthenticated Chromium renders executive and simulated routes",
+      "pass": true,
+      "detail": [
+        "40.890",
+        "84,2%",
+        "1,1%",
+        "R$ 40,84"
+      ]
+    },
+    {
+      "name": "Route scope and map layer controls",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Synced filters and actual CSV download",
+      "pass": true,
+      "detail": {
+        "rows": 11
+      }
+    },
+    {
+      "name": "Quick simulator transfers exact inputs and outputs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "All eight modules navigated without JS errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Mobile public dashboard without horizontal overflow",
+      "pass": true,
+      "detail": []
+    }
+  ]
+}

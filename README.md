@@ -27,7 +27,7 @@ A versão 2.0 apresenta uma interface futurista e interativa, preservando a base
 
 **[Arquivo HTML do dashboard](index.html)** — baixe o projeto e abra o arquivo no navegador. O painel funciona offline, sem servidor Python ativo.
 
-<!-- Após publicar e validar o GitHub Pages, inserir aqui o link público do dashboard. -->
+**[🚀 Acessar dashboard interativo no GitHub Pages](https://callout84.github.io/Supply-Chain-Intelligence/)** — publicado e validado sem autenticação.
 
 ## Escopo analítico
 
@@ -104,7 +104,7 @@ O relatório de validação entregue com a v2.0 registra **77 testes Python apro
 - [Arquitetura v2.0](docs/v2_architecture.md) · [Relatório de validação](docs/validation_report.md)
 - [Integração com Excel e Power BI](docs/integration.md)
 
-**Limitações:** Olist e ANTT foram pesquisados, mas seus registros não integram a simulação. O Colab remoto, o Power BI Desktop e o GitHub Pages público não foram validados no relatório de entrega.
+**Limitações:** Olist e ANTT foram pesquisados, mas seus registros não integram a simulação. O Colab remoto e o Power BI Desktop não foram validados. O GitHub Pages foi validado separadamente após a publicação, com o HTML idêntico ao arquivo homologado e 9/9 verificações públicas aprovadas: [QA público](docs/public_pages_qa.json).
 
 ## Sobre o autor
 
